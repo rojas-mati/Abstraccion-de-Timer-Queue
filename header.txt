@@ -1,0 +1,14 @@
+#include "Console.hpp"
+#include "ConsoleTimedAction.hpp"
+#inclide "ContextAttachment.hpp"
+#include "IAttachment.hpp"
+#include "Interface.hpp"
+#include "ITimedAction.hpp"
+#include "ITimer.hpp"
+#include "Timer.hpp"
+#include "TimerParameter.hpp"
+
+
+[Error] must use '.*' or '->*' to call pointer-to-member function in '((ConsoleTimedAction*)this)->ConsoleTimedAction::method (...)', e.g. '(... ->* ((ConsoleTimedAction*)this)->ConsoleTimedAction::method) (...)'
+
+[solucion] (object->*method)(...);

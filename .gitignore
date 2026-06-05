@@ -1,0 +1,8 @@
+*.o
+*.exe
+*.gch
+*.layout
+*.dev
+*.aps
+*.opt
+*.plg
